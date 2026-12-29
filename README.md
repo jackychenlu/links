@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/%E8%A8%AD%E8%A8%88-%E6%89%8B%E6%A9%9F%E5%84%AA%E5%85%88-b45309?style=for-the-badge" alt="設計: 手機優先">
 </p>
 
+<h3><a href="README.en.md">English</a> | 繁體中文</h3>
+
 遊戲、影片和社群連結，<b>全部放在一頁</b>。
 
 <h3><a href="https://jackychenlu.github.io/links/">▶ 打開連結頁</a></h3>
