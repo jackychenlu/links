@@ -33,7 +33,6 @@ Games, videos and social links, <b>all on one page</b>.
 | Videos | YouTube |
 | Social | Instagram, Threads |
 | Code | GitHub |
-| Other | Muse invite code ZLLPZA |
 
 <details>
 <summary>The whole page</summary>

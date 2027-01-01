@@ -33,7 +33,6 @@
 | 影片 | YouTube |
 | 社群 | Instagram、Threads |
 | 程式 | GitHub |
-| 其他 | Muse 邀請碼 ZLLPZA |
 
 <details>
 <summary>整頁的樣子</summary>
